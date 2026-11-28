@@ -1,4 +1,6 @@
 (() => {
+  const root = document.documentElement;
+  const themeToggle = document.getElementById("theme-toggle");
   const menuToggle = document.getElementById("menu-toggle");
   const mobileMenu = document.getElementById("mobile-menu");
   const copyEmailBtn = document.getElementById("copy-email");
@@ -6,27 +8,31 @@
   const yearEl = document.getElementById("year");
 
   if (yearEl) {
-    yearEl.textContent = String(new Date().getFullYear());
+    yearEl.textContent = new Date().getFullYear();
   }
 
+  // Theme persistence
+  const savedTheme = localStorage.getItem("portfolio-theme");
+  if (savedTheme === "light" || savedTheme === "dark") {
+    root.setAttribute("data-theme", savedTheme);
+  }
+
+  themeToggle?.addEventListener("click", () => {
+    const next = root.getAttribute("data-theme") === "dark" ? "light" : "dark";
+    root.setAttribute("data-theme", next);
+    localStorage.setItem("portfolio-theme", next);
+  });
+
+  // Mobile menu
   menuToggle?.addEventListener("click", () => {
-    const isOpen = menuToggle.getAttribute("aria-expanded") === "true";
-    const nextState = !isOpen;
-    menuToggle.setAttribute("aria-expanded", String(nextState));
-    menuToggle.textContent = nextState ? "Close" : "Menu";
-    if (mobileMenu) {
-      mobileMenu.hidden = !nextState;
-    }
+    mobileMenu?.classList.toggle("open");
   });
 
   mobileMenu?.querySelectorAll("a").forEach((link) => {
-    link.addEventListener("click", () => {
-      menuToggle?.setAttribute("aria-expanded", "false");
-      if (menuToggle) menuToggle.textContent = "Menu";
-      if (mobileMenu) mobileMenu.hidden = true;
-    });
+    link.addEventListener("click", () => mobileMenu.classList.remove("open"));
   });
 
+  // Copy email with toast
   let toastTimer;
   copyEmailBtn?.addEventListener("click", async () => {
     const email = copyEmailBtn.getAttribute("data-email");
@@ -40,4 +46,23 @@
       window.location.href = `mailto:${email}`;
     }
   });
+
+  // Reveal on scroll
+  const reveals = document.querySelectorAll(".reveal");
+  if ("IntersectionObserver" in window) {
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("visible");
+            observer.unobserve(entry.target);
+          }
+        });
+      },
+      { threshold: 0.1 }
+    );
+    reveals.forEach((el) => observer.observe(el));
+  } else {
+    reveals.forEach((el) => el.classList.add("visible"));
+  }
 })();

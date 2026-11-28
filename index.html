@@ -1,395 +1,357 @@
 <!DOCTYPE html>
-<html lang="en" data-type="software" data-radius="sharp" data-buttons="solid">
+<html lang="en" data-theme="dark">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-  <meta name="page-type" content="software" />
-  <meta name="site-kind" content="software" />
-  <meta name="theme-color" content="#F7F6F2" />
-  <title>Lê Tuấn Huy: Backend Engineer Portfolio</title>
-  <meta name="description" content="Portfolio of Lê Tuấn Huy, Fresher Backend Developer specializing in ASP.NET Core, Node.js, relational databases, and Docker." />
-  <meta property="og:title" content="Lê Tuấn Huy: Backend Engineer Portfolio" />
-  <meta property="og:description" content="Backend systems built with ASP.NET Core, Node.js, SQL Server, PostgreSQL, and Docker." />
-  <meta property="og:type" content="website" />
-  <meta property="og:image" content="share.jpg" />
-  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lê Tuấn Huy — Fresher Backend Developer</title>
+  <meta name="description" content="Portfolio & links of Lê Tuấn Huy — Software Engineer specializing in ASP.NET Core, Node.js, relational databases, and Docker." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
-  <script>document.documentElement.classList.add('m-enter');</script>
 </head>
 <body>
-  <header class="nav">
-    <div class="wrap nav__inner">
-      <a class="skip-link" href="#top">Skip to content</a>
-      <a class="brand" href="#top">
-        <span class="brand__mark" aria-hidden="true">LH</span>
-        <span class="brand__name">Lê Tuấn Huy</span>
+  <div class="bg-grid" aria-hidden="true"></div>
+
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#top" class="brand">
+        <span class="brand-dot"></span>
+        <span class="mono">tuanhuy.dev</span>
       </a>
-      <nav class="nav__links" aria-label="Primary">
-        <a href="#projects">Projects</a>
-        <a href="#experience">Experience</a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#links">Links</a>
         <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
         <a href="#education">Education</a>
-        <a href="#contact">Contact</a>
       </nav>
-      <div class="nav__actions">
-        <a class="btn btn--primary nav__cta" href="LeTuanHuy-CV.pdf" download="LeTuanHuy-CV.pdf">Download CV</a>
-        <button id="menu-toggle" class="btn btn--secondary nav__toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-menu">
-          Menu
+      <div class="nav-actions">
+        <button id="theme-toggle" class="icon-btn" type="button" aria-label="Toggle color theme" title="Toggle theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+        </button>
+        <button id="menu-toggle" class="icon-btn mobile-only" type="button" aria-label="Open menu">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="18" y2="18"/></svg>
         </button>
       </div>
     </div>
-    <div id="mobile-menu" class="mobile-menu" hidden>
-      <a href="#projects">Projects</a>
-      <a href="#experience">Experience</a>
+    <div id="mobile-menu" class="mobile-menu">
+      <a href="#links">Links</a>
       <a href="#skills">Skills</a>
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
       <a href="#education">Education</a>
-      <a href="#contact">Contact</a>
-      <a class="btn btn--primary" href="LeTuanHuy-CV.pdf" download="LeTuanHuy-CV.pdf">Download CV</a>
     </div>
   </header>
 
-  <main id="top">
-    <!-- Hero -->
-    <section class="hero" style="--h: 1; --hm: 1" data-enter>
-      <div class="wrap">
-        <div class="hero-text split-grid">
-          <div class="hero__copy">
-            <p class="eyebrow mono">Fresher Backend Developer · Thanh Xuan, Ha Noi</p>
-            <h1>Backend systems in .NET and Node.js.</h1>
-            <p class="hero__lead">
-              Software Engineer focused on RESTful APIs, 3-tier architectures, relational database optimization, and containerized Docker deployments.
-            </p>
-            <div class="btn-row">
-              <a class="btn btn--primary" href="LeTuanHuy-CV.pdf" download="LeTuanHuy-CV.pdf">Download CV</a>
-              <a class="btn btn--secondary" href="https://github.com/leetuanhuy" target="_blank" rel="noopener noreferrer">View GitHub</a>
-            </div>
-          </div>
+  <main id="top" class="container">
+    <!-- Hero Section -->
+    <section class="hero reveal">
+      <div class="hero-content">
+        <div class="status-badge">
+          <span class="pulse"></span>
+          <span>Open to Backend / Fullstack Opportunities</span>
+        </div>
+        <h1>Lê Tuấn Huy</h1>
+        <p class="hero-role mono">Fresher Backend Developer</p>
+        <p class="hero-summary">
+          Software Engineer specializing in backend development with hands-on experience in
+          <strong>ASP.NET Core</strong>, <strong>Node.js</strong>, and relational database systems.
+          Proficient in designing scalable RESTful APIs, multi-tier architectures, and containerized
+          deployment with <strong>Docker</strong>.
+        </p>
 
-          <aside class="spec-panel" aria-label="Engineering profile summary">
-            <div class="spec-panel__head mono">
-              <span>SYSTEM PROFILE</span>
-              <span>2026</span>
-            </div>
-            <svg class="spec-diagram" viewBox="0 0 480 150" role="img" aria-label="Backend architecture layers: API Gateway, Business Logic, Relational Database">
-              <rect x="1" y="1" width="478" height="148" fill="#F7F6F2" stroke="#141413" stroke-opacity="0.18"/>
-              <rect x="20" y="34" width="120" height="82" fill="#EFECE6" stroke="#141413" stroke-opacity="0.3"/>
-              <text x="80" y="68" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11" fill="#1D4ED8">REST API</text>
-              <text x="80" y="90" text-anchor="middle" font-family="IBM Plex Sans, sans-serif" font-size="12" fill="#141413">ASP.NET / Node</text>
-              <line x1="140" y1="75" x2="180" y2="75" stroke="#141413" stroke-opacity="0.45"/>
-              <rect x="180" y="34" width="120" height="82" fill="#EFECE6" stroke="#141413" stroke-opacity="0.3"/>
-              <text x="240" y="68" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11" fill="#1D4ED8">LOGIC</text>
-              <text x="240" y="90" text-anchor="middle" font-family="IBM Plex Sans, sans-serif" font-size="12" fill="#141413">3-Tier · RBAC</text>
-              <line x1="300" y1="75" x2="340" y2="75" stroke="#141413" stroke-opacity="0.45"/>
-              <rect x="340" y="34" width="120" height="82" fill="#EFECE6" stroke="#141413" stroke-opacity="0.3"/>
-              <text x="400" y="68" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11" fill="#1D4ED8">DATA</text>
-              <text x="400" y="90" text-anchor="middle" font-family="IBM Plex Sans, sans-serif" font-size="12" fill="#141413">SQL · Postgres</text>
-            </svg>
-            <dl class="spec-rows">
-              <div class="spec-row">
-                <dt class="mono">Primary Stack</dt>
-                <dd>C# · ASP.NET Core · Node.js</dd>
-              </div>
-              <div class="spec-row">
-                <dt class="mono">Databases</dt>
-                <dd>SQL Server · PostgreSQL · MySQL</dd>
-              </div>
-              <div class="spec-row">
-                <dt class="mono">DevOps</dt>
-                <dd>Docker · Compose · Linux</dd>
-              </div>
-              <div class="spec-row">
-                <dt class="mono">Education</dt>
-                <dd>FPT University · GPA 3.0/4.0</dd>
-              </div>
-            </dl>
-          </aside>
+        <div class="hero-meta">
+          <span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+            Thanh Xuan, Ha Noi
+          </span>
+          <span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            <a href="tel:+84911445220">+84 911 445 220</a>
+          </span>
+        </div>
+
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="https://github.com/leetuanhuy" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+            GitHub Profile
+          </a>
+          <a class="btn btn-secondary" href="LeTuanHuy-CV.pdf" download="LeTuanHuy-CV.pdf">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" x2="12" y1="15" y2="3"/></svg>
+            Download CV
+          </a>
+          <a class="btn btn-secondary" href="mailto:Tuan.huy.dev2003@gmail.com">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+            Send Email
+          </a>
+          <button id="copy-email" class="btn btn-ghost" type="button" data-email="Tuan.huy.dev2003@gmail.com">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg>
+            <span>Copy Email</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Profile Avatar Card -->
+      <aside class="hero-card">
+        <div class="avatar-ring">
+          <div class="avatar-initials" aria-label="Lê Tuấn Huy initials">LTH</div>
+        </div>
+        <div class="terminal-box">
+          <div class="terminal-bar">
+            <span></span><span></span><span></span>
+            <small class="mono">developer.json</small>
+          </div>
+          <pre class="mono"><code>{
+  "name": "Lê Tuấn Huy",
+  "role": "Backend Developer",
+  "stack": ["ASP.NET Core", "Node.js"],
+  "db": ["SQL Server", "PostgreSQL"],
+  "devops": ["Docker", "Linux"]
+}</code></pre>
+        </div>
+      </aside>
+    </section>
+
+    <!-- Portfolio Links Hub -->
+    <section id="links" class="section reveal">
+      <div class="section-header">
+        <span class="section-tag mono">01 // QUICK LINKS</span>
+        <h2>Portfolio &amp; Contact Links</h2>
+      </div>
+      <div class="links-grid">
+        <a class="link-card" href="https://github.com/leetuanhuy" target="_blank" rel="noopener noreferrer">
+          <div class="link-icon">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+          </div>
+          <div class="link-info">
+            <h3>GitHub</h3>
+            <p class="mono">github.com/leetuanhuy</p>
+          </div>
+          <span class="link-arrow">↗</span>
+        </a>
+
+        <a class="link-card" href="https://github.com/NguyenVanCuong7403/MamMoi" target="_blank" rel="noopener noreferrer">
+          <div class="link-icon accent-green">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22v-7"/><path d="M9 15c-3.5 0-6-2.5-6-6 0-2.5 1.5-4.5 3.5-5.5C8 2.8 10 2 12 2s4 .8 5.5 1.5C19.5 4.5 21 6.5 21 9c0 3.5-2.5 6-6 6"/></svg>
+          </div>
+          <div class="link-info">
+            <h3>Featured Project: MamMoi (MMS)</h3>
+            <p class="mono">Graduation Project Repository</p>
+          </div>
+          <span class="link-arrow">↗</span>
+        </a>
+
+        <a class="link-card" href="mailto:Tuan.huy.dev2003@gmail.com">
+          <div class="link-icon accent-blue">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+          </div>
+          <div class="link-info">
+            <h3>Email</h3>
+            <p class="mono">Tuan.huy.dev2003@gmail.com</p>
+          </div>
+          <span class="link-arrow">↗</span>
+        </a>
+
+        <a class="link-card" href="tel:+84911445220">
+          <div class="link-icon accent-purple">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          </div>
+          <div class="link-info">
+            <h3>Phone / Zalo</h3>
+            <p class="mono">+84 911 445 220</p>
+          </div>
+          <span class="link-arrow">↗</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section reveal">
+      <div class="section-header">
+        <span class="section-tag mono">02 // TECH STACK</span>
+        <h2>Skills &amp; Technologies</h2>
+      </div>
+      <div class="skills-grid">
+        <div class="card skill-card">
+          <h3>Languages</h3>
+          <div class="tags">
+            <span class="tag">C#</span>
+            <span class="tag">Java</span>
+            <span class="tag">TypeScript</span>
+            <span class="tag">JavaScript</span>
+            <span class="tag">HTML/CSS</span>
+          </div>
+        </div>
+        <div class="card skill-card">
+          <h3>Backend &amp; Architecture</h3>
+          <div class="tags">
+            <span class="tag">ASP.NET Core Web API</span>
+            <span class="tag">Node.js</span>
+            <span class="tag">Entity Framework Core</span>
+            <span class="tag">Microservices Architecture</span>
+            <span class="tag">RESTful APIs</span>
+          </div>
+        </div>
+        <div class="card skill-card">
+          <h3>Databases &amp; Storage</h3>
+          <div class="tags">
+            <span class="tag">SQL Server</span>
+            <span class="tag">PostgreSQL</span>
+            <span class="tag">MySQL</span>
+            <span class="tag">LINQ Query Optimization</span>
+          </div>
+        </div>
+        <div class="card skill-card">
+          <h3>Frontend</h3>
+          <div class="tags">
+            <span class="tag">ReactJS</span>
+            <span class="tag">Angular</span>
+            <span class="tag">HTML5</span>
+            <span class="tag">CSS3</span>
+            <span class="tag">Bootstrap</span>
+          </div>
+        </div>
+        <div class="card skill-card">
+          <h3>Tools &amp; DevOps</h3>
+          <div class="tags">
+            <span class="tag">Docker</span>
+            <span class="tag">Docker Compose</span>
+            <span class="tag">Git</span>
+            <span class="tag">Postman</span>
+            <span class="tag">Swagger</span>
+            <span class="tag">Linux</span>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- Project 1: CHEM-INVENTORY -->
-    <section id="projects" class="section" style="--h: 1; --hm: 1">
-      <div class="wrap">
-        <div class="section__head">
-          <p class="eyebrow mono">01 // Featured Projects</p>
-          <h2>CHEM-INVENTORY: Lab reagent inventory system.</h2>
-        </div>
-
-        <article class="split-grid">
-          <div class="project-row__copy">
-            <p class="project-meta mono">IRDOP · 06/2026 – Present · Fullstack Developer</p>
-            <p class="project-desc">
-              Full-stack inventory management web application digitizing manual tracking and replacing legacy paper records for internal lab reagents and chemical substances.
-            </p>
-            <ul class="editorial-list">
-              <li>Designed relational PostgreSQL schemas and automated validation pipelines to cross-reference research datasets and eliminate manual entry discrepancies.</li>
-              <li>Implemented RESTful APIs with role-based access control (RBAC) for cross-departmental approval workflows.</li>
-              <li>Optimized query execution for complex product metric lookups, reducing report generation time.</li>
-            </ul>
-            <p class="tech-line mono">Node.js (Express) · PostgreSQL · RESTful API · JavaScript · Docker</p>
-          </div>
-
-          <div class="arch-box">
-            <div class="arch-box__bar mono">
-              <span>CHEM-INVENTORY // PIPELINE</span>
-              <span>RBAC + SQL</span>
+    <!-- Work Experience Section -->
+    <section id="experience" class="section reveal">
+      <div class="section-header">
+        <span class="section-tag mono">03 // EXPERIENCE</span>
+        <h2>Work Experience</h2>
+      </div>
+      <div class="timeline">
+        <article class="card timeline-item">
+          <div class="timeline-head">
+            <div>
+              <h3>Fullstack Developer</h3>
+              <p class="company">Viện Nghiên cứu và Phát triển sản phẩm thiên nhiên (IRDOP)</p>
             </div>
-            <svg class="arch-svg" viewBox="0 0 520 280" role="img" aria-label="CHEM-INVENTORY data validation and RBAC architecture">
-              <rect x="1" y="1" width="518" height="278" fill="#F7F6F2" stroke="#141413" stroke-opacity="0.16"/>
-              <rect x="28" y="28" width="464" height="56" fill="#EFECE6" stroke="#141413" stroke-opacity="0.28"/>
-              <text x="44" y="61" font-family="JetBrains Mono, monospace" font-size="12" fill="#1D4ED8">01 INPUT</text>
-              <text x="132" y="61" font-family="IBM Plex Sans, sans-serif" font-size="14" fill="#141413">Lab Reagent &amp; Chemical Substance Records</text>
-              <line x1="260" y1="84" x2="260" y2="112" stroke="#141413" stroke-opacity="0.45"/>
-              <rect x="28" y="112" width="464" height="56" fill="#EFECE6" stroke="#141413" stroke-opacity="0.28"/>
-              <text x="44" y="145" font-family="JetBrains Mono, monospace" font-size="12" fill="#1D4ED8">02 API</text>
-              <text x="132" y="145" font-family="IBM Plex Sans, sans-serif" font-size="14" fill="#141413">Express REST + RBAC Approval Gate</text>
-              <line x1="260" y1="168" x2="260" y2="196" stroke="#141413" stroke-opacity="0.45"/>
-              <rect x="28" y="196" width="464" height="56" fill="#EFECE6" stroke="#141413" stroke-opacity="0.28"/>
-              <text x="44" y="229" font-family="JetBrains Mono, monospace" font-size="12" fill="#1D4ED8">03 STORE</text>
-              <text x="132" y="229" font-family="IBM Plex Sans, sans-serif" font-size="14" fill="#141413">PostgreSQL Validation &amp; Audit Queries</text>
-            </svg>
+            <span class="date mono">06/2026 – Present</span>
           </div>
+          <div class="tags compact">
+            <span class="tag">Node.js (Express)</span>
+            <span class="tag">PostgreSQL</span>
+            <span class="tag">RESTful API</span>
+            <span class="tag">JavaScript</span>
+            <span class="tag">Docker</span>
+          </div>
+          <ul class="bullet-list">
+            <li>Engineered a full-stack inventory management web application using Node.js and PostgreSQL, digitizing manual tracking and replacing legacy paper records for internal lab reagents and chemical substances.</li>
+            <li>Designed relational database schemas and automated validation pipelines to process and cross-reference research datasets, eliminating data discrepancy and manual entry errors.</li>
+            <li>Built responsive client-facing interfaces and integrated robust RESTful APIs with role-based access control (RBAC), streamlining cross-departmental operations and approval workflows.</li>
+            <li>Optimized query execution and data retrieval for complex product metric lookups, reducing report generation time.</li>
+          </ul>
+        </article>
+
+        <article class="card timeline-item">
+          <div class="timeline-head">
+            <div>
+              <h3>Software Developer Intern</h3>
+              <p class="company">FPT Software</p>
+            </div>
+            <span class="date mono">07/2024 – 01/2025</span>
+          </div>
+          <div class="tags compact">
+            <span class="tag">C#</span>
+            <span class="tag">ASP.NET Core</span>
+            <span class="tag">EF Core</span>
+            <span class="tag">SQL Server</span>
+            <span class="tag">Angular</span>
+            <span class="tag">3-Tier Architecture</span>
+          </div>
+          <ul class="bullet-list">
+            <li>Developed RESTful backend services using C# and ASP.NET Core within a 3-tier architecture, ensuring clean decoupling between Business Logic and Data Access layers.</li>
+            <li>Implemented Repository and Unit of Work patterns with EF Core to encapsulate database transactions, minimizing redundant SQL queries and improving code maintainability.</li>
+            <li>Authored Software Requirement Specifications (SRS) and created test cases to validate edge cases, ensuring compliance with production quality criteria.</li>
+            <li>Integrated frontend interfaces using Angular with backend APIs; refactored core components based on senior engineers' code review feedback during Agile sprints.</li>
+          </ul>
         </article>
       </div>
     </section>
 
-    <!-- Project 2: MamMoi -->
-    <section id="mammoi" class="section" style="--h: 1; --hm: 1">
-      <div class="wrap">
-        <div class="section__head">
-          <h2>MamMoi (MMS): Fruit tree care API platform.</h2>
-        </div>
-
-        <article class="split-grid">
-          <div class="project-row__copy">
-            <p class="project-meta mono">Graduation Project (Team of 5) · 09/2025 – 12/2025 · Backend Developer</p>
-            <p class="project-desc">
-              Fruit tree care support system delivering automated care recommendations through 20+ RESTful APIs, normalized SQL Server schemas, and real-time weather integration.
-            </p>
-            <ul class="editorial-list">
-              <li>Built 20+ ASP.NET Core RESTful APIs for agricultural workflows, tree tracking, and multi-parameter search with structured error handling.</li>
-              <li>Architected normalized SQL Server schemas with Entity Framework Core and LINQ query optimization.</li>
-              <li>Integrated third-party Weather APIs and AI models for sub-second care recommendations; containerized services via Docker Compose.</li>
-            </ul>
-            <p class="tech-line mono">C# · ASP.NET Core · EF Core · SQL Server · ReactJS · Docker Compose</p>
-            <div class="project-actions">
-              <a class="link mono" href="https://github.com/NguyenVanCuong7403/MamMoi" target="_blank" rel="noopener noreferrer">Open GitHub repository ↗</a>
-            </div>
-          </div>
-
-          <div class="arch-box">
-            <div class="arch-box__bar mono">
-              <span>MAMMOI // SERVICE TOPOLOGY</span>
-              <span>20+ APIs</span>
-            </div>
-            <svg class="arch-svg" viewBox="0 0 520 280" role="img" aria-label="MamMoi ASP.NET Core and SQL Server topology">
-              <rect x="1" y="1" width="518" height="278" fill="#F7F6F2" stroke="#141413" stroke-opacity="0.16"/>
-              <rect x="28" y="28" width="464" height="56" fill="#EFECE6" stroke="#141413" stroke-opacity="0.28"/>
-              <text x="44" y="61" font-family="JetBrains Mono, monospace" font-size="12" fill="#1D4ED8">01 CLIENT</text>
-              <text x="136" y="61" font-family="IBM Plex Sans, sans-serif" font-size="14" fill="#141413">ReactJS Dashboard &amp; Search Interface</text>
-              <line x1="260" y1="84" x2="260" y2="112" stroke="#141413" stroke-opacity="0.45"/>
-              <rect x="28" y="112" width="464" height="56" fill="#EFECE6" stroke="#141413" stroke-opacity="0.28"/>
-              <text x="44" y="145" font-family="JetBrains Mono, monospace" font-size="12" fill="#1D4ED8">02 CORE</text>
-              <text x="136" y="145" font-family="IBM Plex Sans, sans-serif" font-size="14" fill="#141413">ASP.NET Core Web API + Weather &amp; AI</text>
-              <line x1="260" y1="168" x2="260" y2="196" stroke="#141413" stroke-opacity="0.45"/>
-              <rect x="28" y="196" width="464" height="56" fill="#EFECE6" stroke="#141413" stroke-opacity="0.28"/>
-              <text x="44" y="229" font-family="JetBrains Mono, monospace" font-size="12" fill="#1D4ED8">03 DATA</text>
-              <text x="136" y="229" font-family="IBM Plex Sans, sans-serif" font-size="14" fill="#141413">EF Core / LINQ → SQL Server (Docker)</text>
-            </svg>
-          </div>
-        </article>
+    <!-- Projects Section -->
+    <section id="projects" class="section reveal">
+      <div class="section-header">
+        <span class="section-tag mono">04 // PROJECTS</span>
+        <h2>Featured Project</h2>
       </div>
-    </section>
-
-    <!-- Work Experience -->
-    <section id="experience" class="section" style="--h: 1; --hm: 1">
-      <div class="wrap">
-        <div class="section__head">
-          <h2>Engineering experience.</h2>
-        </div>
-
-        <div class="split-grid">
-          <div class="exp-column">
-            <article class="exp-card">
-              <p class="mono exp-date">06/2026 – Present</p>
-              <h3>Fullstack Developer — IRDOP</h3>
-              <p class="tech-line mono">Node.js (Express) · PostgreSQL · RESTful API · Docker</p>
-              <ul class="editorial-list">
-                <li>Engineered a full-stack inventory management web app digitizing lab reagent and chemical tracking.</li>
-                <li>Designed relational database schemas and automated validation pipelines to eliminate manual entry errors.</li>
-                <li>Built role-based access control (RBAC) APIs and optimized PostgreSQL queries for complex metric lookups.</li>
-              </ul>
-            </article>
-
-            <article class="exp-card">
-              <p class="mono exp-date">07/2024 – 01/2025</p>
-              <h3>Software Developer Intern — FPT Software</h3>
-              <p class="tech-line mono">C# · ASP.NET Core · EF Core · SQL Server · Angular</p>
-              <ul class="editorial-list">
-                <li>Developed RESTful backend services in C# and ASP.NET Core within a 3-tier architecture separating Business Logic and Data Access.</li>
-                <li>Implemented Repository and Unit of Work patterns with EF Core to encapsulate transactions and reduce redundant SQL queries.</li>
-              </ul>
-            </article>
-          </div>
-
-          <div class="arch-box">
-            <div class="arch-box__bar mono">
-              <span>EXPERIENCE // ARCHITECTURE SCOPE</span>
-              <span>2024 – 2026</span>
-            </div>
-            <svg class="arch-svg" viewBox="0 0 520 340" role="img" aria-label="Backend engineering experience across FPT Software and IRDOP">
-              <rect x="1" y="1" width="518" height="338" fill="#F7F6F2" stroke="#141413" stroke-opacity="0.16"/>
-              <rect x="28" y="28" width="464" height="122" fill="#EFECE6" stroke="#141413" stroke-opacity="0.28"/>
-              <text x="48" y="64" font-family="JetBrains Mono, monospace" font-size="12" fill="#1D4ED8">2026 · IRDOP</text>
-              <text x="48" y="92" font-family="IBM Plex Sans, sans-serif" font-size="15" font-weight="500" fill="#141413">Fullstack Inventory &amp; RBAC Systems</text>
-              <text x="48" y="118" font-family="JetBrains Mono, monospace" font-size="12" fill="#4A4842">Node.js · PostgreSQL · Validation Pipelines</text>
-              <rect x="28" y="186" width="464" height="122" fill="#EFECE6" stroke="#141413" stroke-opacity="0.28"/>
-              <text x="48" y="222" font-family="JetBrains Mono, monospace" font-size="12" fill="#1D4ED8">2024 · FPT SOFTWARE</text>
-              <text x="48" y="250" font-family="IBM Plex Sans, sans-serif" font-size="15" font-weight="500" fill="#141413">3-Tier .NET Services &amp; EF Core Patterns</text>
-              <text x="48" y="276" font-family="JetBrains Mono, monospace" font-size="12" fill="#4A4842">ASP.NET Core · Repository · Unit of Work · SRS</text>
-            </svg>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Technical Skills & Education -->
-    <section id="skills" class="section" style="--h: 1; --hm: 1">
-      <div class="wrap">
-        <div class="section__head">
-          <h2>Technical skills and education.</h2>
-        </div>
-
-        <div class="split-grid">
+      <article class="card project-card">
+        <div class="project-head">
           <div>
-            <dl class="spec-table">
-              <div class="spec-table__row">
-                <dt class="mono">Languages</dt>
-                <dd>C#, Java, TypeScript, JavaScript, HTML/CSS</dd>
-              </div>
-              <div class="spec-table__row">
-                <dt class="mono">Backend</dt>
-                <dd>ASP.NET Core Web API, Node.js, EF Core, RESTful APIs</dd>
-              </div>
-              <div class="spec-table__row">
-                <dt class="mono">Databases</dt>
-                <dd>SQL Server, PostgreSQL, MySQL, LINQ Optimization</dd>
-              </div>
-              <div class="spec-table__row">
-                <dt class="mono">Frontend</dt>
-                <dd>ReactJS, Angular, HTML5, CSS3, Bootstrap</dd>
-              </div>
-              <div class="spec-table__row">
-                <dt class="mono">DevOps</dt>
-                <dd>Docker, Docker Compose, Git, Postman, Swagger, Linux</dd>
-              </div>
-            </dl>
-
-            <div id="education" class="edu-block">
-              <div class="edu-block__left">
-                <h3>FPT University — Software Engineering</h3>
-                <p class="edu-degree">10/2022 – 08/2026 · GPA: 3.0 / 4.0</p>
-              </div>
-            </div>
+            <span class="project-badge mono">Graduation Project • Team of 5 • Backend Developer</span>
+            <h3>MamMoi (MMS) – Fruit Tree Care Support System</h3>
           </div>
+          <span class="date mono">09/2025 – 12/2025</span>
+        </div>
+        <div class="tags compact">
+          <span class="tag">C#</span>
+          <span class="tag">ASP.NET Core Web API</span>
+          <span class="tag">EF Core</span>
+          <span class="tag">SQL Server</span>
+          <span class="tag">ReactJS</span>
+          <span class="tag">Docker Compose</span>
+        </div>
+        <ul class="bullet-list">
+          <li>Designed and developed 20+ RESTful APIs using ASP.NET Core to handle core agricultural workflows, tree tracking, and multi-parameter search functionalities with structured error handling.</li>
+          <li>Architected normalized relational database schemas in SQL Server and implemented efficient data access layers using Entity Framework Core and LINQ, optimizing data queries and relationships.</li>
+          <li>Integrated third-party Weather APIs and AI models to process real-time environmental metrics, automating personalized tree-care recommendations with sub-second response times.</li>
+          <li>Containerized the multi-service application using Docker Compose, standardizing local environments across the 5-member team and cutting project setup time.</li>
+          <li>Built interactive frontend dashboards with ReactJS, integrating asynchronous backend endpoints with robust client-side state management.</li>
+        </ul>
+        <div class="project-footer">
+          <a class="btn btn-primary" href="https://github.com/NguyenVanCuong7403/MamMoi" target="_blank" rel="noopener noreferrer">
+            View Source on GitHub ↗
+          </a>
+        </div>
+      </article>
+    </section>
 
-          <div class="arch-box">
-            <div class="arch-box__bar mono">
-              <span>STACK // LAYER MATRIX</span>
-              <span>.NET + NODE</span>
-            </div>
-            <svg class="arch-svg" viewBox="0 0 520 300" role="img" aria-label="Technical stack matrix from frontend to containers">
-              <rect x="1" y="1" width="518" height="298" fill="#F7F6F2" stroke="#141413" stroke-opacity="0.16"/>
-              <rect x="28" y="24" width="464" height="52" fill="#EFECE6" stroke="#141413" stroke-opacity="0.28"/>
-              <text x="48" y="55" font-family="JetBrains Mono, monospace" font-size="12" fill="#1D4ED8">INTERFACE</text>
-              <text x="150" y="55" font-family="IBM Plex Sans, sans-serif" font-size="14" fill="#141413">ReactJS · Angular · TypeScript</text>
-              <rect x="28" y="92" width="464" height="52" fill="#EFECE6" stroke="#141413" stroke-opacity="0.28"/>
-              <text x="48" y="123" font-family="JetBrains Mono, monospace" font-size="12" fill="#1D4ED8">SERVICES</text>
-              <text x="150" y="123" font-family="IBM Plex Sans, sans-serif" font-size="14" fill="#141413">ASP.NET Core Web API · Node.js</text>
-              <rect x="28" y="160" width="464" height="52" fill="#EFECE6" stroke="#141413" stroke-opacity="0.28"/>
-              <text x="48" y="191" font-family="JetBrains Mono, monospace" font-size="12" fill="#1D4ED8">STORAGE</text>
-              <text x="150" y="191" font-family="IBM Plex Sans, sans-serif" font-size="14" fill="#141413">SQL Server · PostgreSQL · EF Core</text>
-              <rect x="28" y="228" width="464" height="52" fill="#EFECE6" stroke="#141413" stroke-opacity="0.28"/>
-              <text x="48" y="259" font-family="JetBrains Mono, monospace" font-size="12" fill="#1D4ED8">RUNTIME</text>
-              <text x="150" y="259" font-family="IBM Plex Sans, sans-serif" font-size="14" fill="#141413">Docker · Docker Compose · Linux</text>
-            </svg>
-          </div>
+    <!-- Education Section -->
+    <section id="education" class="section reveal">
+      <div class="section-header">
+        <span class="section-tag mono">05 // EDUCATION</span>
+        <h2>Education</h2>
+      </div>
+      <div class="card edu-card">
+        <div>
+          <h3>FPT University</h3>
+          <p class="company">Bachelor of Software Engineering</p>
+        </div>
+        <div class="edu-meta">
+          <span class="date mono">10/2022 – 08/2026</span>
+          <span class="gpa mono">GPA: 3.0 / 4.0</span>
         </div>
       </div>
     </section>
   </main>
 
-  <!-- Contact & Footer -->
-  <footer id="contact" class="closing" style="--h: 1; --hm: 1">
-    <div class="wrap closing__wrap">
-      <div class="closing__main split-grid">
-        <div>
-          <div class="section__head">
-            <h2>Contact and resume.</h2>
-          </div>
-
-          <div class="contact-grid">
-            <div class="contact-item">
-              <span class="mono contact-label">Email</span>
-              <div class="contact-value-row">
-                <a class="link" href="mailto:Tuan.huy.dev2003@gmail.com">Tuan.huy.dev2003@gmail.com</a>
-                <button id="copy-email" class="btn btn--secondary btn--sm" type="button" data-email="Tuan.huy.dev2003@gmail.com">Copy email</button>
-              </div>
-            </div>
-
-            <div class="contact-item">
-              <span class="mono contact-label">Phone</span>
-              <span class="contact-plain">+84 911 445 220</span>
-            </div>
-
-            <div class="contact-item">
-              <span class="mono contact-label">GitHub</span>
-              <a class="link" href="https://github.com/leetuanhuy" target="_blank" rel="noopener noreferrer">github.com/leetuanhuy ↗</a>
-            </div>
-
-            <div class="contact-item">
-              <span class="mono contact-label">Location</span>
-              <span class="contact-plain">Thanh Xuan, Ha Noi</span>
-            </div>
-          </div>
-
-          <div class="closing__cta">
-            <a class="btn btn--primary" href="LeTuanHuy-CV.pdf" download="LeTuanHuy-CV.pdf">Download CV</a>
-          </div>
-        </div>
-
-        <aside class="spec-panel" aria-label="Resume overview">
-          <div class="spec-panel__head mono">
-            <span>RESUME SUMMARY</span>
-            <span>PDF</span>
-          </div>
-          <svg class="arch-svg" viewBox="0 0 480 210" role="img" aria-label="Target roles and availability summary">
-            <rect x="1" y="1" width="478" height="208" fill="#F7F6F2" stroke="#141413" stroke-opacity="0.16"/>
-            <rect x="24" y="24" width="432" height="68" fill="#EFECE6" stroke="#141413" stroke-opacity="0.28"/>
-            <text x="42" y="52" font-family="JetBrains Mono, monospace" font-size="12" fill="#1D4ED8">TARGET ROLES</text>
-            <text x="42" y="76" font-family="IBM Plex Sans, sans-serif" font-size="14" fill="#141413">Fresher / Junior Backend .NET &amp; Node.js Developer</text>
-            <rect x="24" y="114" width="432" height="68" fill="#EFECE6" stroke="#141413" stroke-opacity="0.28"/>
-            <text x="42" y="142" font-family="JetBrains Mono, monospace" font-size="12" fill="#1D4ED8">DOCUMENT</text>
-            <text x="42" y="166" font-family="IBM Plex Sans, sans-serif" font-size="14" fill="#141413">LeTuanHuy-CV.pdf (2 pages · Updated 2026)</text>
-          </svg>
-        </aside>
-      </div>
-
-      <div class="closing__legal">
-        <span>© <span id="year">2026</span> Lê Tuấn Huy</span>
-        <div class="closing__links">
-          <a class="link" href="https://github.com/leetuanhuy" target="_blank" rel="noopener noreferrer">GitHub</a>
-          <a class="link" href="LeTuanHuy-CV.pdf" download="LeTuanHuy-CV.pdf">Download CV</a>
-          <a class="link" href="#top">Back to top</a>
-        </div>
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Lê Tuấn Huy. Built with HTML, CSS &amp; Vanilla JS.</p>
+      <div class="footer-links">
+        <a href="LeTuanHuy-CV.pdf" download="LeTuanHuy-CV.pdf">Download CV</a>
+        <a href="https://github.com/leetuanhuy" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="mailto:Tuan.huy.dev2003@gmail.com">Email</a>
+        <a href="#top">Back to top ↑</a>
       </div>
     </div>
   </footer>
 
-  <div id="toast" class="toast" role="status" aria-live="polite">Email copied to clipboard</div>
+  <div id="toast" class="toast" role="status" aria-live="polite">Email copied to clipboard!</div>
 
   <script src="script.js"></script>
 </body>
