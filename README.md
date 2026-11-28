@@ -1,18 +1,24 @@
-# Hi there, I'm Huy 👋
+# Portfolio — Lê Tuấn Huy
 
-I'm a **Software Engineer** specializing in **Backend & Fullstack Development**. I enjoy designing robust APIs, working with distributed systems, and architecting clean, scalable applications.
+Static HTML/CSS/JS portfolio & quick-links page built from CV, ready to deploy on **GitHub Pages**.
 
----
+## Files
+- `index.html` — Main portfolio & quick-links page
+- `style.css` — Responsive dark/light theme styles
+- `script.js` — Theme toggle, mobile menu, copy-email toast, scroll animations
 
-### 🛠 Tech Stack & Tools
-
-- **Backend:** C#, .NET / ASP.NET Core, Node.js, NestJS
-- **Architecture & Patterns:** Microservices, RESTful APIs, Clean Architecture, CQRS
-- **Databases & Caching:** SQL Server, PostgreSQL, Redis
-- **DevOps & Containers:** Docker, Docker Compose, Git, CI/CD pipelines
-- **Frontend Basics:** Angular, React, TypeScript
-
----
-
-### 📬 Connect with Me
-- Email: tuan.huy.dev2003@gmail.com
+## Deploy to GitHub Pages
+1. Create a new repository on GitHub (e.g. `leetuanhuy.github.io` for your main site, or `portfolio` for a project site).
+2. Push these files (`index.html`, `style.css`, `script.js`) to the `main` branch:
+   ```bash
+   git init
+   git add .
+   git commit -m "Initial portfolio"
+   git branch -M main
+   git remote add origin https://github.com/leetuanhuy/<repo-name>.git
+   git push -u origin main
+   ```
+3. On GitHub, go to **Settings → Pages → Build and deployment**:
+   - Source: **Deploy from a branch**
+   - Branch: `main` / `/ (root)`
+   - Click **Save** and wait ~1 minute for your live URL.
