@@ -175,53 +175,51 @@
       </div>
       <div class="skills-grid">
         <div class="card skill-card">
-          <h3>Languages</h3>
+          <h3>Core (Proficient)</h3>
           <div class="tags">
             <span class="tag">C#</span>
-            <span class="tag">Java</span>
-            <span class="tag">TypeScript</span>
-            <span class="tag">JavaScript</span>
-            <span class="tag">HTML/CSS</span>
-          </div>
-        </div>
-        <div class="card skill-card">
-          <h3>Backend &amp; Architecture</h3>
-          <div class="tags">
-            <span class="tag">ASP.NET Core Web API</span>
-            <span class="tag">Node.js</span>
+            <span class="tag">ASP.NET Core (MVC / Web API)</span>
             <span class="tag">Entity Framework Core</span>
-            <span class="tag">Microservices Architecture</span>
-            <span class="tag">RESTful APIs</span>
-          </div>
-        </div>
-        <div class="card skill-card">
-          <h3>Databases &amp; Storage</h3>
-          <div class="tags">
             <span class="tag">SQL Server</span>
             <span class="tag">PostgreSQL</span>
-            <span class="tag">MySQL</span>
-            <span class="tag">LINQ Query Optimization</span>
+            <span class="tag">LINQ Optimization</span>
+            <span class="tag">RESTful APIs</span>
+            <span class="tag">Docker</span>
           </div>
         </div>
         <div class="card skill-card">
-          <h3>Frontend</h3>
+          <h3>Working Knowledge</h3>
           <div class="tags">
+            <span class="tag">Node.js (Express)</span>
             <span class="tag">ReactJS</span>
             <span class="tag">Angular</span>
-            <span class="tag">HTML5</span>
-            <span class="tag">CSS3</span>
-            <span class="tag">Bootstrap</span>
+            <span class="tag">TypeScript</span>
+            <span class="tag">YARP Gateway</span>
+            <span class="tag">RabbitMQ</span>
+            <span class="tag">Redis</span>
+            <span class="tag">SignalR</span>
+            <span class="tag">Clean Architecture</span>
+            <span class="tag">CQRS</span>
           </div>
         </div>
         <div class="card skill-card">
-          <h3>Tools &amp; DevOps</h3>
+          <h3>Tools &amp; Integrations</h3>
           <div class="tags">
-            <span class="tag">Docker</span>
             <span class="tag">Docker Compose</span>
             <span class="tag">Git</span>
             <span class="tag">Postman</span>
             <span class="tag">Swagger</span>
+            <span class="tag">PayOS</span>
+            <span class="tag">Cloudinary</span>
+            <span class="tag">Seq</span>
             <span class="tag">Linux</span>
+          </div>
+        </div>
+        <div class="card skill-card">
+          <h3>Languages</h3>
+          <div class="tags">
+            <span class="tag">Vietnamese (Native)</span>
+            <span class="tag">English (Technical Reading &amp; Basic Communication)</span>
           </div>
         </div>
       </div>
@@ -250,9 +248,9 @@
             <span class="tag">Docker</span>
           </div>
           <ul class="bullet-list">
-            <li>Engineered a full-stack inventory management web application using Node.js and PostgreSQL, digitizing manual tracking and replacing legacy paper records for internal lab reagents and chemical substances.</li>
-            <li>Designed relational database schemas and automated validation pipelines to process and cross-reference research datasets, eliminating data discrepancy and manual entry errors.</li>
-            <li>Built responsive client-facing interfaces and integrated robust RESTful APIs with role-based access control (RBAC), streamlining cross-departmental operations and approval workflows.</li>
+            <li>Built and deployed a production chemical &amp; lab reagent inventory web app used daily by 3 internal user groups: Lab Analysts, Chemical Managers, and Department Heads.</li>
+            <li>Designed relational PostgreSQL schemas and automated validation pipelines to process and cross-reference research datasets, eliminating manual entry errors.</li>
+            <li>Implemented RESTful APIs with role-based access control (RBAC) to streamline cross-departmental approval workflows.</li>
             <li>Optimized query execution and data retrieval for complex product metric lookups, reducing report generation time.</li>
           </ul>
         </article>
@@ -299,22 +297,17 @@
           </div>
           <div class="tags compact">
             <span class="tag">C#</span>
-            <span class="tag">.NET 10</span>
+            <span class="tag">.NET</span>
             <span class="tag">ASP.NET Core</span>
-            <span class="tag">Clean Architecture</span>
-            <span class="tag">CQRS</span>
             <span class="tag">YARP Gateway</span>
             <span class="tag">RabbitMQ</span>
             <span class="tag">SQL Server</span>
-            <span class="tag">Redis</span>
-            <span class="tag">Seq</span>
             <span class="tag">Docker Compose</span>
           </div>
           <ul class="bullet-list">
-            <li>Architected a microservices platform with 4 backend services (Identity, Wallet, Payment, Notification) behind a Microsoft YARP API Gateway with rate limiting and Correlation ID tracing.</li>
-            <li>Implemented Clean Architecture and CQRS in Wallet Service with SQL Server Stored Procedures under a Database-per-Service design.</li>
-            <li>Built event-driven communication and distributed Saga orchestration via RabbitMQ for order checkouts, wallet debit/credit, and notifications.</li>
-            <li>Integrated JWT with Refresh Tokens, Redis for distributed caching/locks, Seq for centralized logging, and Docker Compose for multi-container orchestration.</li>
+            <li>Solved multi-service routing and authentication by placing 4 services (Identity, Wallet, Payment, Notification) behind a Microsoft YARP API Gateway with JWT and Correlation ID tracing.</li>
+            <li>Handled asynchronous order-to-wallet updates via RabbitMQ and ensured atomic balance changes in Wallet Service using SQL Server Stored Procedures.</li>
+            <li>Applied Clean Architecture and CQRS patterns in Wallet Service under a Database-per-Service design, packaged with Docker Compose.</li>
           </ul>
           <div class="project-footer">
             <a class="btn btn-primary" href="https://github.com/leetuanhuy/Nexpay" target="_blank" rel="noopener noreferrer">
