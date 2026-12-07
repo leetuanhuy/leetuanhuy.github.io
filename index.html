@@ -301,13 +301,15 @@
             <span class="tag">ASP.NET Core</span>
             <span class="tag">YARP Gateway</span>
             <span class="tag">RabbitMQ</span>
+            <span class="tag">SignalR</span>
             <span class="tag">SQL Server</span>
             <span class="tag">Docker Compose</span>
           </div>
           <ul class="bullet-list">
-            <li>Solved multi-service routing and authentication by placing 4 services (Identity, Wallet, Payment, Notification) behind a Microsoft YARP API Gateway with JWT and Correlation ID tracing.</li>
-            <li>Handled asynchronous order-to-wallet updates via RabbitMQ and ensured atomic balance changes in Wallet Service using SQL Server Stored Procedures.</li>
-            <li>Applied Clean Architecture and CQRS patterns in Wallet Service under a Database-per-Service design, packaged with Docker Compose.</li>
+            <li>Architected a microservices platform (Identity, Wallet, Order, Payment, Notification) behind a Microsoft YARP API Gateway with RBAC, JWT, and Correlation ID tracing.</li>
+            <li>Implemented Escrow &amp; Refund Saga orchestration via RabbitMQ and deadlock-free SQL Server Stored Procedures for P2P wallet transfers, withdrawals, and atomic balance updates.</li>
+            <li>Integrated dynamic VietQR Napas 247 payments with HMAC-SHA256 Webhook IPN verification, idempotent settlement, and SignalR WebSockets for real-time balance &amp; notification streaming.</li>
+            <li>Applied Clean Architecture and CQRS in Wallet Service alongside a Seller Dashboard and bilingual (VI/EN) UI, orchestrated with Docker Compose.</li>
           </ul>
           <div class="project-footer">
             <a class="btn btn-primary" href="https://github.com/leetuanhuy/Nexpay" target="_blank" rel="noopener noreferrer">
