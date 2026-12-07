@@ -205,7 +205,11 @@
         <div class="card skill-card">
           <h3>Tools &amp; Integrations</h3>
           <div class="tags">
+            <span class="tag">xUnit</span>
+            <span class="tag">Moq</span>
+            <span class="tag">FluentAssertions</span>
             <span class="tag">Docker Compose</span>
+            <span class="tag">CI/CD</span>
             <span class="tag">Git</span>
             <span class="tag">Postman</span>
             <span class="tag">Swagger</span>
@@ -248,7 +252,7 @@
             <span class="tag">Docker</span>
           </div>
           <ul class="bullet-list">
-            <li>Built and deployed an internal ERP system in production (covering lab reagent/chemical inventory, cross-departmental approvals, and research tracking) used daily by 3 internal user groups: Lab Analysts, Chemical Managers, and Department Heads.</li>
+            <li>Built and deployed an internal ERP system in production via internal Git CI/CD (covering lab reagent/chemical inventory, cross-departmental approvals, and research tracking) used daily by 3 internal user groups: Lab Analysts, Chemical Managers, and Department Heads.</li>
             <li>Designed relational PostgreSQL schemas and automated validation pipelines to process and cross-reference research datasets, eliminating manual entry errors.</li>
             <li>Implemented RESTful APIs with role-based access control (RBAC) to streamline cross-departmental approval workflows.</li>
             <li>Optimized query execution and data retrieval for complex product metric lookups, reducing report generation time.</li>
@@ -294,6 +298,7 @@
               <span class="project-badge mono">Personal Project • Microservices • Backend Developer</span>
               <h3>Nexpay – Fintech &amp; Digital Wallet Microservices Platform</h3>
             </div>
+            <span class="date mono">10/2026 – Present</span>
           </div>
           <div class="tags compact">
             <span class="tag">C#</span>
@@ -303,13 +308,14 @@
             <span class="tag">RabbitMQ</span>
             <span class="tag">SignalR</span>
             <span class="tag">SQL Server</span>
+            <span class="tag">xUnit / Moq</span>
             <span class="tag">Docker Compose</span>
           </div>
           <ul class="bullet-list">
             <li>Architected a microservices platform (Identity, Wallet, Order, Payment, Notification) behind a Microsoft YARP API Gateway with RBAC, JWT, and Correlation ID tracing.</li>
-            <li>Implemented Escrow &amp; Refund Saga orchestration via RabbitMQ and deadlock-free SQL Server Stored Procedures for P2P wallet transfers, withdrawals, and atomic balance updates.</li>
-            <li>Integrated dynamic VietQR Napas 247 payments with HMAC-SHA256 Webhook IPN verification, idempotent settlement, and SignalR WebSockets for real-time balance &amp; notification streaming.</li>
-            <li>Applied Clean Architecture and CQRS in Wallet Service alongside a Seller Dashboard and bilingual (VI/EN) UI, orchestrated with Docker Compose.</li>
+            <li>Implemented Escrow &amp; Refund Saga orchestration via RabbitMQ and deadlock-free SQL Server Stored Procedures for concurrent P2P wallet transfers, withdrawals, and atomic balance updates.</li>
+            <li>Integrated dynamic VietQR Napas 247 &amp; VNPay payments with HMAC-SHA256/512 Webhook IPN verification, idempotent settlement (preventing duplicate deductions), and SignalR WebSockets for real-time balance streaming.</li>
+            <li>Applied Clean Architecture and CQRS, covered by xUnit, Moq, and FluentAssertions unit tests for core order lifecycle, withdrawal requests, and HMAC webhook security.</li>
           </ul>
           <div class="project-footer">
             <a class="btn btn-primary" href="https://github.com/leetuanhuy/Nexpay" target="_blank" rel="noopener noreferrer">
