@@ -57,7 +57,7 @@
         <p class="hero-role mono">Fresher Backend Developer</p>
         <p class="hero-summary">
           Backend Developer focused on <strong>.NET</strong>, with hands-on experience building and maintaining
-          production systems. I care about <strong>clean architecture</strong>, <strong>data integrity</strong>,
+          production systems. Focused on <strong>clean architecture</strong>, <strong>data integrity</strong>,
           and writing code that is testable and easy to maintain.
         </p>
 
@@ -222,7 +222,7 @@
           <h3>Languages</h3>
           <div class="tags">
             <span class="tag">Vietnamese (Native)</span>
-            <span class="tag">English: Academic Preparatory English 6 (FPT University)</span>
+            <span class="tag">English: Technical reading &amp; SRS writing</span>
           </div>
         </div>
       </div>
@@ -307,14 +307,17 @@
             <span class="tag">RabbitMQ</span>
             <span class="tag">SignalR</span>
             <span class="tag">SQL Server</span>
-            <span class="tag">xUnit / Moq</span>
+            <span class="tag">Redis</span>
+            <span class="tag">Seq</span>
+            <span class="tag">TypeScript</span>
+            <span class="tag">xUnit / Moq / Vitest</span>
             <span class="tag">Docker Compose</span>
           </div>
           <ul class="bullet-list">
-            <li>Architected a microservices platform (Identity, Wallet, Order, Payment, Notification) behind a Microsoft YARP API Gateway with RBAC, JWT, and Correlation ID tracing.</li>
+            <li>Architected 5 services (Identity, Wallet, Order, Payment, Notification) behind a Microsoft YARP API Gateway with RBAC, JWT, Redis caching/locks, Seq logging, and Correlation ID tracing.</li>
             <li>Implemented Escrow &amp; Refund Saga orchestration via RabbitMQ and deadlock-free SQL Server Stored Procedures for concurrent P2P wallet transfers, withdrawals, and atomic balance updates.</li>
             <li>Integrated dynamic VietQR Napas 247 &amp; VNPay payments with HMAC-SHA256/512 Webhook IPN verification, idempotent settlement (preventing duplicate deductions), and SignalR WebSockets for real-time balance streaming.</li>
-            <li>Applied Clean Architecture and CQRS, covered by xUnit, Moq, and FluentAssertions unit tests for core order lifecycle, withdrawal requests, and HMAC webhook security.</li>
+            <li>Verified core business logic and React 19 + TypeScript UI with 35 automated tests (22 xUnit/Moq backend unit tests + 13 Vitest frontend component tests, 100% passing).</li>
           </ul>
           <div class="project-footer">
             <a class="btn btn-primary" href="https://github.com/leetuanhuy/Nexpay" target="_blank" rel="noopener noreferrer">
